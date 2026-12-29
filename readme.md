@@ -23,6 +23,6 @@ Este repositório reúne minha evolução acadêmica, desde os primeiros conceit
 Os arquivos serão organizados conforme o avanço das aulas, exercícios e atividades práticas da disciplina.
 ---
 
-\<sub>📖 Curso: Tecnologia em Análise e Desenvolvimento de Sistemas\</sub>
-\<sub>🐍 Linguagem principal: Python\</sub>
-\<sub>📌 Status: Em desenvolvimento\</sub>
+<sub>📖 Curso: Tecnologia em Análise e Desenvolvimento de Sistemas</sub><br>
+<sub>🐍 Linguagem principal: Python</sub><br>
+<sub>📌 Status: Em desenvolvimento</sub>
