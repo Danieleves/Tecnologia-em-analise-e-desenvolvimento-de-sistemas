@@ -16,7 +16,12 @@ Este repositório reúne minha evolução acadêmica, desde os primeiros conceit
 
 ## 📚 Conteúdo estudado
 
-- [x] Início dos estudos em Python.
+- [x] Aula 1 - Introdução à Lógica e Algoritmos- .
+- [x] Aula 2 - Algoritmos sequenciais. Dados, Variáveis e Comandos de Entrada e Saída.
+- [ ] Aula 3 - Algoritmos sequenciais. Estruturas de seleção ou decisão .
+- [ ] Aula 4 - Algoritmos iterativos. Estruturas de repetição.
+- [ ] Aula 5 - Funções.
+- [ ] Aula 6 - Tuplas, listas, dicionários e strings.
 
 ## 📂 Organização do repositório
 
