@@ -2,7 +2,8 @@
 maca = 2.3
 laranja = 3.6
 banana = 1.85
-preco = 0
+precoTotal = 0
+continuar = True
 condicao = True
 while condicao:
     print("Assai Atacados")
@@ -11,20 +12,39 @@ while condicao:
     print("Laranja: R$ {:.2f}".format(laranja))
     print("Banana: R$ {:.2f}".format(banana))
     print("--------------")
-    x = input("Digite o nome da fruta que se deseja comprar (ou 'sair' para encerrar): ")
-    if(x == "maçã"):
+    produto = input("Digite o nome da fruta que se deseja comprar (ou 'sair' para encerrar): ")
+    if(produto == "maçã"):
         preco = float(input("Digite a quantidade que deseja comprar: "))
-        print("O preço total da compra é: R$ {:.2f}".format(preco * maca))
-        condicao = False
-    elif(x == "laranja"):
+        precoTotal += preco * maca
+        print("O preço total da compra é: R$ {:.2f}".format(precoTotal))
+        if(continuar):
+            continuar = input("Deseja continuar comprando? (s/n): ")
+            if(continuar == "n"):
+                condicao = False
+    elif(produto == "laranja"):
         preco = float(input("Digite a quantidade que deseja comprar: "))
-        print("O preço total da compra é: R$ {:.2f}".format(preco * laranja))
-        condicao = False
-    elif(x == "banana"):
+        precoTotal += preco * laranja
+        print("O preço total da compra é: R$ {:.2f}".format(precoTotal))
+        if(continuar):
+            continuar = input("Deseja continuar comprando? (s/n): ")
+            if(continuar == "n"):
+                condicao = False
+    elif(produto == "banana"):
         preco = float(input("Digite a quantidade que deseja comprar: "))
-        print("O preço total da compra é: R$ {:.2f}".format(preco * banana))
+        precoTotal += preco * banana
+        print("O preço total da compra é: R$ {:.2f}".format(precoTotal))
+        if(continuar):
+            continuar = input("Deseja continuar comprando? (s/n): ")
+            if(continuar == "n"):
+                condicao = False
+    elif(produto != "maçã" and produto != "laranja" and produto != "banana" and produto != "sair"):
+        print("Produto inválido! Digite um produto válido.")
+    elif(produto == "sair"):
         condicao = False
-    elif(x == "sair"):
-        condicao = False
-    print("Obrigado por comprar conosco! Page suas comprar no caixa mais próximo!")
+
+if(condicao == False):
+    print("Obrigado por comprar conosco! O preço total da compra é: R$ {:.2f}".format(precoTotal))
+    print("Pague no caixa mais próximo. Volte sempre!")
+           
+
 
